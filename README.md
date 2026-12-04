@@ -1,5 +1,3 @@
-# dio-agent-security-mentor
-Proposta conduzir uma análise estruturada de segurança, com foco em identificar, compreender, avaliar, mitigar e validar vulnerabilidades. A principio será feito +2 persona: Como o agente se comporta - Knowledge,Skill e AGENTS: estruturado pela OpenAI Generative-Pre-trained-Transformer e pelo Pre-trained do propio Hermes-agent!
 # DIO Agent — Security Mentor
 
 Projeto de especialização do DIO Agent para análise de vulnerabilidades, avaliação de riscos e orientação de mitigação.
