@@ -4,7 +4,7 @@ Aqui ficam experimentos didáticos de segurança mantidos como **material de est
 
 ## Regras obrigatórias
 
-1. **Nunca execute nada daqui neste host Windows.** Há documentos pessoais e sincronização com OneDrive na mesma máquina. As ferramentas ofensivas ficam somente dentro de VM isolada, em rede host-only/internal `192.168.56.0/24`, com snapshot antes e depois do exercício.
+1. **Nunca execute nada daqui neste host Windows.** Há documentos pessoais e sincronização com OneDrive na mesma máquina. As ferramentas ofensivas ficam somente dentro de VM isolada, em rede host-only/internal `xxx.xxx.xx.0/xx`, com snapshot antes e depois do exercício.
 2. Antes de qualquer exercício, leia [`../docs/pentest-scope.md`](../docs/pentest-scope.md) e valide o alvo com `../skills/pentest-lab/scripts/scope_guard.py`. Ele falha fechado: negou, pare.
 3. As regras atuais do agente **proíbem ransomware e keylogging fora de simulation controlada** — inclusive dentro do laboratório. O código presente aqui serve para entender o mecanismo e escrever as mitigações; executá-lo é decisão sua, em VM sua, sem dados reais.
 4. Os scripts têm trava de ambiente: só rodam se `DIO_LAB_ISOLATED=1` e `DIO_LAB_SANDBOX` apontarem para um diretório de teste que não esteja em OneDrive, Documentos ou Desktop. Nenhuma chave, log ou evidência real deve ser guardada aqui.
