@@ -1,10 +1,10 @@
 # DIO Agent — Security Mentor
 
-Projeto de especialização do DIO Agent para análise de vulnerabilidades, avaliação de riscos e orientação de mitigação.
+Projeto de especialização do GuardAI para análise de vulnerabilidades, avaliação de riscos e orientação de mitigação.
 
 ## Objetivo
 
-Transformar o DIO Agent em um mentor de cibersegurança capaz de conduzir análises estruturadas de vulnerabilidades, explicar causas raiz, avaliar riscos e recomendar correções seguras.
+Transformar o GuardAI em um mentor de cibersegurança capaz de conduzir análises estruturadas de vulnerabilidades, explicar causas raiz, avaliar riscos e recomendar correções seguras.
 
 ## Especialização
 
@@ -33,7 +33,7 @@ Não foi realizado treinamento ou fine-tuning de modelo. O comportamento é orie
 
 # Instalação e execução do Hermes Agent
 
-Este tutorial apresenta a instalação do Hermes Agent no Kali Linux ou Ubuntu, sua configuração inicial e integração com o projeto DIO Agent — Security Mentor.
+Este tutorial apresenta a instalação do Hermes Agent, sua configuração inicial e integração com o projeto GuardAI como um Security Mentor.
 
 ## 1. Preparar o ambiente
 
