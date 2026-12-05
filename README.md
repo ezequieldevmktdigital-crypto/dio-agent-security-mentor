@@ -1,4 +1,4 @@
-# DIO Agent — Security Mentor
+# GuardAI Agent — Security Mentor
 
 Projeto de especialização do GuardAI para análise de vulnerabilidades, avaliação de riscos e orientação de mitigação.
 
